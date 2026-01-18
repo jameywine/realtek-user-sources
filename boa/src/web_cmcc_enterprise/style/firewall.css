@@ -1,0 +1,18 @@
+/* CSS Document */
+
+.noselect
+{
+	-moz-user-select: none;
+	cursor: default;
+} 
+
+.top-hours {
+    background: #808080;
+}
+.selectable {background: #C0C0C0;}
+.selectable.selected {background: #f90;}
+.data_vertical table th, .data_vertical table td{
+	font-size: 10px;
+	text-align: left;
+	padding-left: 8px;
+}

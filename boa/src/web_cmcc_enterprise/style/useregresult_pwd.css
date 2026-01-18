@@ -1,0 +1,76 @@
+/* CSS Document */
+
+#reg_back {
+	background: #4CBBE2 none repeat scroll 0 0;
+    border-radius: 10px 10px 0 0;
+    height: 40px;
+    margin: 50px auto 0;
+    width: 600px;
+	text-align: right;
+}
+#reg_back a {
+	line-height: 40px;
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	text-decoration: none;
+	margin-right: 20px;
+}
+#reg_back a:link {color: #fff;}
+#reg_back a:visited {color: #fff;}
+#reg_back a:active {color: #fff;}
+#reg_back a:hover {color: #fff;}
+
+#reg_title {
+	height: 60px;
+	font-weight: normal;
+	font-size: 26px;
+	line-height: 60px;
+	color: red;
+}
+body { 
+	font-family: "微软雅黑";
+	background-attachment: fixed;
+	/*background-image: url('images/loid_register.gif');*/
+	background-repeat: no-repeat;
+	background-position: center top;
+	text-align:center;
+	background:#EFF1EE;
+}
+#div_login_copyright {
+	height: 30px;
+	padding-top: 30px;
+}
+div.msg {
+	font-size: 20px;
+	position: relative;
+	margin: auto;
+	width: 400px;
+	text-align: center;
+}
+
+
+body,form{		
+	text-align: center;
+	padding: 0;
+	margin: 0;
+}
+form{
+	margin: 0 auto;
+}
+.progress{
+	width:395px;
+	position: relative;
+	color: white;
+	-moz-progress-bar: white;
+	-webkit-progress-value: white;
+}
+#reg_bg{
+	background: #fff none repeat scroll 0 0;
+    border-radius: 10px;
+    margin: 0 auto;
+    height: 450px;
+    position: relative;
+    text-align: center;
+    width: 600px;
+}

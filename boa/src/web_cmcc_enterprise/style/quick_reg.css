@@ -1,0 +1,25 @@
+/* CSS Document */
+
+#reg_act {
+	height: 120px;
+	text-align: center;
+}
+
+.reg_btn {
+	-moz-user-select: none;
+	width: 296px;
+	height: 50px;
+	text-align: center;
+	border-radius: 10px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #77CCE9; /*让边框变为1px宽度，直线，#CCC颜色*/
+}
+
+.savebtn {
+	-moz-user-select: none;
+	background: #ffffff none repeat scroll 0 0;
+	width: 300px;
+	height: 50px;
+	text-align: center;
+	border-radius: 10px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #77CCE9; /*让边框变为1px宽度，直线，#CCC颜色*/
+}

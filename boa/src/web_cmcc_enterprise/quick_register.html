@@ -1,0 +1,223 @@
+<!DOCTYPE html PUBLIC "-//W3C//Dtd XHTML 1.0 Transitional//EN" "http://www.w3.org/tr/xhtml1/Dtd/xhtml1-Transitional.dtd">
+<html>
+<head>
+<title>中国移动融合企业网关</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="style/ont.css" type="text/css" rel="stylesheet" />
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/common.js"></script>
+<script type="text/javascript" src="js/menu_dir.js"></script>
+<script type="text/javascript" src="js/menu.js"></script>
+<script type="text/javascript" src="js/url.js"></script>
+
+<style type="text/css">
+.regbtn {
+	-moz-user-select: none;
+	background: #ffffff none repeat scroll 0 0;
+	width: 300px;
+	height: 50px;
+	text-align: center;
+	border-radius: 10px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #77CCE9; /*让边框变为1px宽度，直线，#CCC颜色*/
+}
+</style>
+<script type="text/javascript">
+Ont.CurUserName = "CMCCAdmin";
+Ont.CurLoginUser = 2;
+Ont.StrOntModel = "H10g-02";
+Ont.DisableLoidCfg = 1;
+Ont.ProvinceCode = "GENERAL";
+Ont.SsidWebControl = 1;
+Ont.LogoutTimeout = 300000;
+Ont.LanNum  = 4;
+Ont.UsbNum  = 1;
+Ont.WifiNum = 1;
+Ont.SsidNum = 4;
+Ont.PotsNum = 1;
+Ont.ProtocolVer = 3;
+Ont.Webdevicename = "H10g";
+Ont.PotsNum = 1;
+Ont.dev_uplink_type = "Gpon";
+Ont.QuickAuto = 0;
+Ont.SWVER = "V1.0.0.0";
+Ont.SWHZ4VER = "ZG_HZ4_FW_1GV_18_02_02_001";
+
+
+Ont.CurMainMenu = "quickset";
+Ont.CurSubMenu = "quick_register";
+
+function quick_sn()
+{
+	window.location.href = "quick_snreg.html";
+}
+
+function quick_reg()
+{
+	window.location.href = "quick_reg.html";
+}
+
+function WebInit()
+{
+	$("#div_save").hide();
+	if(Ont.DisableLoidCfg == 0)
+	{
+		$("#pwdreg").hide();	
+		$("#loidreg").show();
+	}
+	else
+	{
+		$("#pwdreg").show();	
+		$("#loidreg").hide();	
+	}
+	
+	$("#snreg").click(function(){
+		quick_sn();
+	});
+	$("#pwdreg").click(function(){
+		quick_reg();
+	});
+	$("#loidreg").click(function(){
+		quick_reg();
+	});
+}
+
+//]]>
+</script>
+
+<script type="text/javascript">
+
+$(function() {
+	if (window.top.location.href == window.location.href)
+	{
+		window.location.href = "/index.html";
+		return;
+	}
+
+	$.each(Ont.MainMenu, function(mi, mv){
+		if (mv.id == Ont.CurMainMenu)
+		{
+			/*
+			if (mv.id == "help")
+			{
+				initHelpMenu(mv.submenu);
+			}
+			*/
+			$.each(mv.submenu, function(smi, smv){
+				if (smv.id == Ont.CurSubMenu)
+				{
+					if (!isSubMenuShow(smv))
+					{
+						window.top.location.href = "/admin/login.asp";
+					}
+					return false;
+				}
+			});
+			return false;
+		}
+	});
+
+	window.Ont.InitProvince();
+
+	WriteMainMenu();
+	WriteSubMenu();
+	WebInit();
+	initMainContent();
+
+	$S("XWebPageName", Ont.CurSubMenu);
+	$("#XForm").attr("action", "/GponForm/" + Ont.CurSubMenu + "_Form");
+
+	setTimeout(function(){window.top.location.href = "logout.html";}, Ont.LogoutTimeout);
+	
+	$("#logout").click(function() {
+		window.top.location.href = "logout.html";
+	});
+	
+	$("#btn_cancel").click(function() {
+		onCancel();
+	});
+
+	$("#login_username").html(Ont.CurUserName);
+	$("#logout").html(Ont.StrLogout);
+	//$("#ont_name").html(Ont.StrOntName);
+	//$("#ont_model").html(Ont.StrOntModel.replace("/(^_*)|(_*$)/g", ""));
+
+	$(".x_table tr:nth-child(even)").addClass("even");
+	$(".x_table tr:nth-child(odd)").addClass("odd");
+	var webdevicename=Ont.Webdevicename + "融合企业网关";
+	$("#device_name").html(webdevicename);
+});
+
+function onCancel()
+{
+	window.location.reload();
+}
+
+</script>
+</head>
+<body id="x_root_body">
+
+<div id="header">
+	<div id="logo"></div>
+	<div id="header_info">
+		<div id="dev_info">终端型号：<span id="device_name"></span></div>
+		<div id="user_info">欢迎您，<span id="login_username">admin</span>
+		<a href="#" id="logout"></a>
+		</div>
+	</div>
+</div>
+
+<div id="menu">
+	<div id="main_menu"></div>
+</div>
+
+<div id="container">
+
+<div id="nav">
+	<div id="nav_header"></div>
+	<div id="sub_menu"></div>
+</div>
+
+<div id="maincontent">
+
+<div id="content">
+
+<form id="XForm" name="XForm" method="post" action="">
+<input id="XWebPageName" name="XWebPageName" type="hidden" value="" />
+
+
+
+<!--<script type="text/javascript">WriteMainTitle("设备认证", "quick_reg");</script>-->
+<div id="x_quick_reg" class="x_main_content">
+<div class="x_sub_title">设备认证</div>
+<div class="x_form_area">
+
+<div style="height: 50px">
+</div>
+<div id="reg_main">
+<input type="button" id="snreg" name="snreg" class="regbtn" value="SN认证" style="font-size:20px;color:#77CCE9;" onmouseover="this.style.backgroundColor='#77CCE9';this.style.color='white';" onmouseout="this.style.backgroundColor='';this.style.color='#77CCE9';"/></br></br>
+<input type="button" id="pwdreg" name="pwdreg" class="regbtn" value="PASSWORD认证" style="font-size:20px;color:#77CCE9;" onmouseover="this.style.backgroundColor='#77CCE9';this.style.color='white';" onmouseout="this.style.backgroundColor='';this.style.color='#77CCE9';"/>
+<input type="button" id="loidreg" name="loidreg" class="regbtn" value="LOID认证" style="font-size:20px;color:#77CCE9;" onmouseover="this.style.backgroundColor='#77CCE9';this.style.color='white';" onmouseout="this.style.backgroundColor='';this.style.color='#77CCE9';"/>
+</div>
+
+</div>
+</div>
+
+
+<div id="div_save" class="x_form_save">
+	<input type="button" id="btn_save" class="btn_save" value="确定" />
+	<input type="button" id="btn_cancel" class="btn_cancel" value="取消" />
+</div>
+
+</form>
+<div style="clear:both;"></div>
+
+</div> <!-- end of div[content] -->
+
+</div>
+
+</div>
+
+</body>
+</html>
+
+

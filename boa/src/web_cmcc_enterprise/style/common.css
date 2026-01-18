@@ -1,0 +1,37 @@
+
+html,body { background-color: #EEEEEE;}
+header {background-color: #ffffff;color: #000000;}
+footer{background-color:transparent;}
+i{font-style:normal;}
+/*业务代码*/
+/*form {padding-left: .1rem;padding-right: .1rem;}*/
+.am-header{background-color: #ffffff;color: #000000;border-bottom: 1px solid #1a1a1a;}
+.am-header .am-header-title{color: #000000;}
+.am-btn:focus{background:#1ABDE6;color: #fff;outline: 0px solid transparent;border-color:#1ABDE6; }
+.am-btn-skip:focus{background:#ffffff;color: #000000;outline: 0px solid transparent;border-color:#1ABDE6; display: block; width: 16%;}
+.am-form-field {
+    /*border:0;
+    appearance:none;
+    -moz-appearance:none;
+    -webkit-appearance:none;*/
+}
+.am-first-header-title{margin:0 0;font-size:2rem;font-weight:400;text-align:left;display:block;word-wrap:normal;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+.am-g{background-color:#ffffff; border-bottom: 1px solid transparent;margin-bottom: 1px;padding: .5rem;}
+.am-u-sm-4{vertical-align: middle;line-height: 1.2;}
+.select{
+    /*background: url(../images/arrow.png) no-repeat scroll right center transparent;*/
+    /*padding-right: 2rem;*/
+    /*width:auto;*/
+}
+.text-center{text-align: center;}
+.blue{color:#79cae7;}
+.am-panel-bd{
+    padding: 0px;
+}
+#multconfig{
+    background-color:transparent;
+    margin: 0px;
+    font-size: 2rem;
+    border: 0px;
+}
+.but-hover{background:#1ABDE6;color: #FFFFFF;}

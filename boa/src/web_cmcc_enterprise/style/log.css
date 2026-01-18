@@ -1,0 +1,23 @@
+/* CSS Document */
+
+.X_LOG {
+	width: 530px;
+	height: 280px;
+}
+
+.X_LOG_LI {
+	width: 530px;
+	height: 250px;
+}
+
+.X_LOG_TEXT {
+	width: 95%;
+	height: 100%;
+	text-align: left;
+	vertical-align: top;
+	font-size: 10px;
+}
+
+#btn_log_clean {
+	margin-right: 20px;
+}

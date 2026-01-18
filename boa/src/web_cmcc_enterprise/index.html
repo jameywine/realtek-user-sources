@@ -1,0 +1,48 @@
+
+<% cmccEnterpriseHtmlDocType(); %>
+<html>
+<head>
+<title><% multilang(LANG_CMCC_INTEGRATED_ENTERPRISE_GATEWAY); %></title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/menu_dir.js"></script>
+<script type="text/javascript" src="js/menu.js"></script>
+<script type="text/javascript" src="js/url.js"></script>
+<script>
+<% initProductInfo(); %>
+
+var CurMainMenu = "quickset";
+var CurSubMenu = "quick_register";
+
+
+function getDefaultPage()
+{
+	$.each(Ont.MainMenu, function(mi, mv) {
+		if (Ont.CurLoginUser & mv.show) {
+			CurMainMenu = mv.id;
+			$.each(mv.submenu, function(smi, smv) {
+				if (isSubMenuShow(smv)) {
+					CurSubMenu = smv.id;
+					return false;
+				}
+			});
+			return false;
+		}
+	});
+}
+
+$(function() {
+	//getDefaultPage();
+	$("#contentfrm").attr("src", CurSubMenu + ".asp");
+});
+</script>
+</head>
+<frameset rows="*" frameborder="0" framespacing="0">
+	<frame id="contentfrm" name="contentfrm" frameborder="0" noresize="noresize" scrolling="auto" />
+	<noframes>
+		<body>
+			<p>Sorry, your browser does not handle frames!</p>
+		</body>
+	</noframes>
+</frameset>
+</html>

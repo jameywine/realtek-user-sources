@@ -1,0 +1,1731 @@
+html, body, div, ul, li, span, p, a img, form,
+table, caption, tbody, tfoot, thead, tr, th, td {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+}
+
+body, input, td, p, span {
+    font-family: "微软雅黑";
+}
+
+body {text-align: center;}
+input {ime-mode: disabled;}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+td {
+	text-align: center;
+	vertical-align: middle;
+}
+
+ol, ul {list-style: none;}
+
+div {
+	margin:0 auto;
+	text-align: center;
+	vertical-align: middle;
+}
+
+#top .top_logo {
+	width: 980px;
+	height: 50px;
+	line-height: 50px;
+	text-align: right;
+	background-image: url(../images/cmcc_logo.png);
+	background-repeat: no-repeat;
+	background-position: 80px 20px;
+	background-color: #2bbdd4;
+}
+
+#top .top_logo li {margin-right: 15px;}
+
+#top .top_logo a {
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	text-decoration: none;
+	margin-right: 20px;
+}
+#top .top_logo a:link {color: #fff;}
+#top .top_logo a:visited {color: #fff;}
+#top .top_logo a:active {color: #fff;}
+#top .top_logo a:hover {color: #fff;}
+
+#top .top_bottom {
+	width: 980px;
+	height: 0px;
+	font-size: 2px;
+	background-color: #2bbdd4;
+}
+
+#menu {
+	width: 980px;
+	height: 130px;
+}
+
+#menu_left, #menu_right {float: left;}
+
+#menu_left {
+	width: 150px;
+	height: 130px;
+	line-height: 130px;
+	background-color: #2bbdd4;
+	color: #fff;
+	font-weight: bold;
+}
+
+#menu_left li {
+	font-size: 32px;
+}
+
+#menu_right {
+	width: 830px;
+	height: 100px;
+}
+
+#ont_name, #ont_model {
+	float: left;
+}
+
+#ont_info {
+	width: 830px;
+	height: 25px;
+	line-height: 30px;
+	font-weight: bold;
+	font-size: 16px;
+	color: #2bbdd4;
+}
+
+#ont_info li {
+	float: left;
+}
+
+#ont_name {
+	width: 700px;
+	height: 25px;
+	background-color: #2bbdd4;
+	text-align: right;
+	padding-right: 20px;
+}
+
+#ont_model {
+	width: 110px;
+	height: 25px;
+	background-color: #2bbdd4;
+}
+
+#menu_top {
+	width: 830px;
+	height: 0px;
+	margin-top: 0px;
+	font-size: 2px;
+}
+
+#menu_top .menu_top_back, #menu_top .menu_top_current {
+	float: left;
+	width: 70px;
+	height: 0px;
+	line-height: 0px;
+}
+
+#menu_top .menu_top_back {
+	background-color: #2bbdd4;
+}
+
+#menu_top .menu_top_current {
+	background-color: #e9e9e9;
+}
+
+#main_menu {
+	width: 830px;
+	height: 70px;
+	line-height: 30px;
+	background-color: #2bbdd4;
+}
+
+#main_menu ul {
+	padding-left: 20px;
+}
+
+#main_menu li {
+	width: 70px;
+	height: 70px;
+	line-height: 30px;
+	float: left;
+	margin: 0px 12px;
+	background-repeat: no-repeat; 
+	background-position: 15px 0px; 
+}
+
+#main_menu .main_menu_current {
+	background-color: #2bbdd4;
+}
+
+#main_menu a {
+	display: block;
+	font-weight: bold;
+	font-size: 16px;
+	text-decoration: none;
+	width: 70px;
+	height: 30px;
+	padding-top: 40px;
+}
+
+#main_menu a:link {color: #fff;}
+#main_menu a:visited {color: #fff;}
+#main_menu a:active {color: #fff;}
+#main_menu a:hover {color: #fff;}
+
+#main_menu .main_menu_current a {
+	font-weight: bold;
+	text-decoration: none;
+	color: #fff;
+}
+
+#main_menu .main_menu_current a:link {color: #fff45c;}
+#main_menu .main_menu_current a:visited {color: #fff;}
+#main_menu .main_menu_current a:active {color: #fff45c;}
+#main_menu .main_menu_current a:hover {color: #fff45c;}
+
+#main_menu #status 		{ background-image: url("../images/nav_status_n.png"); }
+#main_menu #network 		{ background-image: url("../images/nav_network_n.png"); }
+#main_menu #security 	{ background-image: url("../images/nav_security_n.png"); }
+#main_menu #application 	{ background-image: url("../images/nav_appl_n.png"); }
+#main_menu #admin 		{ background-image: url("../images/nav_admin_n.png"); }
+#main_menu #diagnosis 	{ background-image: url("../images/nav_diag_n.png"); }
+#main_menu #help 		{ background-image: url("../images/nav_help_n.png"); }
+
+#main_menu #status_active		{ background-image: url("../images/nav_status_h.png"); }
+#main_menu #network_active		{ background-image: url("../images/nav_network_h.png"); }
+#main_menu #security_active 		{ background-image: url("../images/nav_security_h.png"); }
+#main_menu #application_active 	{ background-image: url("../images/nav_appl_h.png"); }
+#main_menu #admin_active			{ background-image: url("../images/nav_admin_h.png"); }
+#main_menu #diagnosis_active		{ background-image: url("../images/nav_diag_h.png"); }
+#main_menu #help_active			{ background-image: url("../images/nav_help_h.png"); }
+
+#sub_menu {
+	width: 830px;
+	height: 35px;
+	line-height: 35px;
+	background-color: #303841;
+}
+
+#sub_menu ul {
+	padding-left: 20px;
+}
+
+#sub_menu li {
+	float: left;
+	padding: 0 15px;
+}
+
+#sub_menu li span {
+	margin-left: 12px;
+	margin-right: 12px;
+}
+
+#sub_menu a {
+	font-size: 14px;
+	text-decoration: none;
+}
+#sub_menu a:link {color: #fff;}
+#sub_menu a:visited {color: #fff;}
+#sub_menu a:active {color: #fff;}
+#sub_menu a:hover {color: #fff;}
+
+#sub_menu .sub_menu_current a {
+	text-decoration: none;
+	color: #fff;
+}
+
+#sub_menu .sub_menu_current a:link {color: #fff45c; font-weight: bold;}
+#sub_menu .sub_menu_current a:visited {color: #fff45c;}
+#sub_menu .sub_menu_current a:active {color: #fff45c;}
+#sub_menu .sub_menu_current a:hover {color: #fff45c;}
+
+#content_top {
+	width: 980px;
+	height: 0px;
+	line-height: 0px;
+	font-size: 2px;
+}
+
+#content_top li {
+	float: left;
+}
+
+.x_main_content {
+	width: auto;
+}
+
+#ct_left {
+	width: 150px;
+	height: 0px;
+}
+
+#xct_left {
+	width: 150px;
+	height: 0px;
+	background-color: #888888;
+}
+
+#ct_right {
+	width: 769px;
+	height: 0px;
+}
+
+#xct_right {
+	width: 767px;
+	height: 15px;
+	background-color: #888888;
+}
+
+#copyright {
+	width: 980px;
+	height: 60px;
+	line-height: 60px;
+	color: #333333;
+    font-family: "微软雅黑";
+    font-size: 14px;
+}
+
+#foot {
+	width: auto;
+	height: 100px;
+	line-height: 35px;
+	vertical-align: top;
+}
+
+#foot li {
+	float: left;
+	vertical-align: top;
+}
+
+#foot li a:visited, #foot li a:active, #foot li a:focus {
+	outline: #A87C5E dotted 1px;
+}
+
+#foot li img {
+	cursor: pointer;
+	text-align: center;
+	margin-top: 6px;
+}
+
+#foot1 {
+	width: 150px;
+	height: 35px;
+	background-color: #303841;
+}
+
+#foot2 {
+	width: 450px;
+	height: 35px;
+	background-color: #e9e9e9;
+}
+
+#foot3 {
+	width: 110px;
+	height: 35px;
+	background-color: #e9e9e9;
+}
+
+#foot4 {
+	width: 110px;
+	height: 35px;
+	background-color: #e9e9e9;
+}
+
+#foot5 {
+	width: 160px;
+	height: 35px;
+	background-color: #eeeeee;
+}
+
+#content_help {
+	width: 980px;
+}
+
+#content, #help_area {
+	float: left;
+}
+
+#content {
+	width: 820px;
+	background: #E9E9E9;
+}
+
+#help_area {
+	width: 160px;
+	height: 600px;
+	background-color: #eeeeee;
+}
+
+#help_box {
+	/* top, right, bottom, left */
+	margin: 25px 8px 10px 12px;
+	word-wrap:break-word; overflow: hidden;
+	text-align: left;
+	vertical-align: top;
+	font-size: 14px;
+}
+
+#tcontent {
+	width: 820px;
+}
+
+#main_title {
+    float: left;
+	width: 150px;
+	height: 600px;
+	background: #303841;
+}
+
+#main_title  ul {
+    padding-top: 30px
+}
+
+#main_content {
+	padding-top: 30px;
+    float: left;
+	width: 660px;
+}
+
+#div_save {
+	height: 100px;
+	line-height: 100px;
+}
+
+.x_main_title {
+	width: 150px;
+	height: 25px;
+	line-height: 25px;
+}
+
+.x_main_title li {
+	float: left;
+}
+
+.x_main_title .xmt1 {
+	width: 142px;
+	height: 24px;
+	text-align: right;
+	color: #fff;
+	font-weight: bold;
+	font-size: 14px;
+	background-color: #303841;
+	border-bottom: 1px solid #303841;
+}
+
+.x_main_title .xmt1 a {
+	color: #fff;
+	font-weight: normal;
+	font-size: 14px;
+	text-decoration: none
+}
+
+.x_main_title .xmt1 a:link {color: #fff;}
+.x_main_title .xmt1 a:visited {color: #fff;}
+.x_main_title .xmt1 a:active {color: #fff;}
+.x_main_title .xmt1 a:hover {color: #fff;}
+
+.x_main_title .xmt2 {
+	width: 8px;
+	height: 24px;
+	background-color: #303841;
+	border-bottom: 1px solid #303841;
+}
+
+.x_main_title .xmt3 {
+	width: 560px;
+	height: 25px;
+}
+
+.x_main_title_active {
+	width: 150px;
+	height: 25px;
+	line-height: 25px;
+}
+
+.x_main_title_active li {
+	float: left;
+}
+
+.x_main_title_active .xmt1 {
+	width: 142px;
+	height: 25px;
+	text-align: right;
+	font-weight: bold;
+	font-size: 14px;
+	background-color: #303841;
+}
+
+.x_main_title_active .xmt1 a {
+	color: #fff45c;
+	font-weight: bold;
+	font-size: 14px;
+	text-decoration: none
+}
+
+.x_main_title_active .xmt1 a:link {color: #fff45c;}
+.x_main_title_active .xmt1 a:visited {color: #fff45c;}
+.x_main_title_active .xmt1 a:active {color: #fff45c;}
+.x_main_title_active .xmt1 a:hover {color: #fff45c;}
+
+.x_main_title_active .xmt2 {
+	width: 8px;
+	height: 25px;
+	background-color: #303841;
+}
+
+.x_main_title_active .xmt3 {
+	width: 560px;
+	height: 25px;
+}
+
+.x_sub_title {
+	position: relative;
+	padding-top: 0px;
+   	width: 100%;
+}
+
+.x_sub_title li {
+	float: left;
+}
+
+.xst1 {
+	width: 142px;
+	text-align: right;
+	vertical-align: top;
+	background-color: #E7E7E7;
+	color: #000000;
+	font-size: 14px;
+}
+
+.xst2 {
+	width: 7px;
+}
+
+.xst3_title {
+	width: auto;
+	text-align: left;
+	font-size: 14px;
+	font-weight: bold;
+	line-height: 40px;
+}
+
+.xst3 {
+	width: 100%;
+}
+
+.x_form_area {
+	position: relative;
+	width: 100%;
+}
+
+.x_form_line2 {
+	width: auto;
+	line-height: 40px;
+}
+
+.x_form_line2 li {
+	float: left;
+	background-color:white;
+}
+
+.x_form_caption2 {
+	width: 50%;
+	text-align: center;
+	vertical-align: middle;
+	font-size: 15px;
+	color: #000000;
+	background-color:white;
+}
+
+.x_form_input2 {
+	width: 50%;
+	text-align: left;
+	vertical-align: middle;
+	font-size: 15px;
+	color: #000000;
+}
+
+.x_form_line {
+	width: auto;
+	line-height: 40px;
+}
+
+.x_form_line li {
+	float: left;
+	background-color:white;
+	border-bottom: 1px solid #e9e9e9;
+}
+
+.x_form_caption {
+	width: 40%;
+	text-align: right;
+	vertical-align: middle;
+	font-size: 15px;
+	color: #000000;
+	background-color:white;
+	border-bottom: 1px solid #e9e9e9;
+}
+
+.x_form_input {
+	width: 50%;
+	height: 40px;
+	text-align: left;
+	vertical-align: middle;
+	font-size: 15px;
+	color: #000000;
+	padding-left:10%;
+}
+
+.x_form_input input {
+	margin-top: 4px!important;
+	margin-top: 8px;
+	padding: 0 5px;
+	border: none;
+}
+
+.x_form_input select {
+	margin-top: 4px!important;
+	margin-top: 8px;
+	padding-left: 5px;
+}
+
+.x_form_input option {
+	padding: 0 5px;
+}
+
+.x_form_input input[type="button"]
+{
+	padding: 0 20px;
+}
+
+.x_form_text {
+	width: 560px;
+	height: 40px;
+	text-align: left;
+	font-size: 14px;
+	color: #000000;
+}
+
+.x_divide_line {
+	display: none;
+	width: 600px;
+	height: 30px;
+	line-height: 30px;
+}
+
+.x_divide_line li {
+	float: left;
+}
+
+.x_line {
+	width: 540px;
+	height: 1px;
+	background-image: url(../images/hline.png)
+}
+
+.x_table {
+	border-collapse: collapse;
+	border: 1px solid #aaaaaa;
+	width: 100%;
+	margin: 20px 0px;
+	font-size: 12px;
+}
+
+.x_table th {
+	border: 1px solid #aaaaaa;
+	background-color: #cccccc;
+	vertical-align: middle;
+}
+
+.x_table tr {
+	height: 30px;
+	vertical-align: middle;
+}
+
+.x_table tr.even {
+    background: #EFEFEF;
+}
+
+.x_table tr.odd {
+    background: #BDD7E7;
+}
+
+.x_table tr:nth-child(even) {
+	background: #EFEFEF;
+}
+
+.x_table tr:nth-child(odd) {
+	background: #BDD7E7;
+}
+
+.x_table td {
+    border: 1px solid #aaaaaa;
+    vertical-align: middle;
+	padding: 0px 8px;
+}
+
+.x_table .x_td1 {
+	border: 1px solid #aaaaaa;
+	background-color: #efefef;
+	vertical-align: middle;
+}
+
+.x_table .x_td2 {
+	border: 1px solid #aaaaaa;
+	background-color: #bdd7e7;
+	vertical-align: middle;
+}
+
+.body_bg {
+	background: #ffffff none repeat scroll 0 0;
+    font-family: "微软雅黑";
+    text-align: center;
+}
+
+.body_quick {
+	text-align: center;
+	background-color: #ffffff;
+}
+
+#reg_percent {
+	height: 30px;
+	text-align: center;
+	color: #C3C3C3;
+	font-size: 22px;
+}
+
+#process_bar {
+	width: 450px;
+	height: 10px;
+	background-color: #2bbdd4;
+	text-align:left;
+	float:left;
+}
+
+#reg_txt {
+	height: 30px;
+	line-height: 30px;
+	color: #000000;
+	font-size: 16px;
+	text-align: center;
+}
+
+#reg_note {
+	height: 30px;
+	line-height: 30px;
+	color: #C3C3C3;
+	font-size: 20px;
+	text-align: center;
+}
+
+#reg_bg {
+	background: #fff none repeat scroll 0 0;
+    border-radius: 10px;
+    margin: 0 auto;
+    height: auto;
+    position: relative;
+    text-align: center;
+    width: auto;
+}
+
+#reg_back {
+	background: #363e47 none repeat scroll 0 0;
+    border-radius: 10px 10px 0 0;
+    height: 40px;
+    margin: 50px auto 0;
+    width: 600px;
+	text-align: right;
+}
+
+#reg_back a {
+	line-height: 40px;
+	color: #fff;
+	font-size: 15px;
+	font-weight: bold;
+	text-decoration: none;
+	margin-right: 20px;
+}
+#reg_back a:link {color: #fff;}
+#reg_back a:visited {color: #fff;}
+#reg_back a:active {color: #fff;}
+#reg_back a:hover {color: #fff;}
+
+#reg_title {
+	font-weight: normal;
+	line-height: 60px;
+	color: #5aaadb;
+}
+
+#reg_main {
+	margin-top: 30px;
+	height: 20px;
+}
+
+#reg_content {
+	height: 80px;
+	padding-top: 30px;
+	text-align: center;
+}
+
+#reg_img {
+	padding: 0 0 0 210px;
+	float: left;
+}
+
+#reg_alert {
+	width: 450px;
+	padding: 0 0 0 10px;
+	font-size: 20px;
+	line-height: 26px;
+	text-align: center;
+}
+
+#reg_btn {
+	text-align: center;
+}
+
+.btn_reg {
+	background: #36bdd2 none repeat scroll 0 0;
+    border-radius: 5px 5px 10px;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    height: 40px;
+    margin-top: 10px;
+    text-align: center;
+    width: 120px;
+}
+
+#reg_service {
+	height: 20px;
+	padding-left: 510px;
+	font-size: 16px;
+	text-align: left;
+}
+
+#reg_copyright {
+	height: 20px;
+	padding-top: 50px;
+	padding-left: 50px;
+	font-size: 14px;
+	color: #fff;
+	text-align: left;
+}
+
+.btn_save {
+	background: #36bdd2 none repeat scroll 0 0;
+    border: 1px solid #36bdd2;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    height: 30px;
+    line-height: 14px;
+    min-width: 90px;
+    margin: 0px 10px;
+}
+
+.btn_cancel {
+	background: #ffffff none repeat scroll 0 0;
+    border: 1px solid #36bdd2;
+    border-radius: 4px;
+    color: #36bdd2;
+    cursor: pointer;
+    font-size: 14px;
+    height: 30px;
+    line-height: 14px;
+    min-width: 90px;
+    margin: 0px 10px;
+}
+
+#div_title_info {
+	width: 100%;
+	height: 30px;
+	text-align: left;
+	line-height: 30px;
+	font-size: 20px;
+}
+
+#quick_info {
+	width: 100%;
+	text-align: center;
+}
+
+#quick_main {
+	width: 50%;
+	text-align: center;
+}
+
+@media (max-device-width: 480px){
+	#quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:30px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 110%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 110%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 110%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 45%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:5%;
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 45%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:2%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+@media (min-width: 480px) and (max-device-width: 640px){
+	#quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:45px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway@2x.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 120%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 120%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 120%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 45%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:5%;
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 45%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:2%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+@media (min-width: 640px) and (max-width: 800px){
+    #quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:55px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway@3x.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 100%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 100%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 100%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 45%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 45%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:8%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+@media (min-width: 800px) and (max-width: 1000px){
+    #quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:65px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway@4x.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 90%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 90%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 90%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 40%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 40%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:10%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+@media (min-width: 1000px) and (max-width: 1300px){
+    #quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:75px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway@5x.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 85%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 85%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 85%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 37%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 37%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:10%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+@media (min-width: 1300px) and (max-width: 1700px){
+    #quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:105px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway@6x.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 90%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 90%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 90%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 40%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 40%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:10%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+@media (min-width: 1700px){
+    #quick_img {
+		width: 100%;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		height:117px;
+		background-repeat: no-repeat;
+		background-image: url(../images/cmcc_gateway@7x.png);
+		background-position:0%;
+	}
+	
+	.regbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 90%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+		color:white;
+	}
+	
+	.userinfo_sn {
+		-moz-user-select: none;
+		width: 90%;
+		height: 36px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.userinfo_pw {
+		-moz-user-select: none;
+		width: 90%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	}
+	
+	.befbtn{
+		-moz-user-select: none;
+		background: #ffffff none repeat scroll 0 0;
+		width: 40%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		font-size:16px;
+	}
+
+	.nextbtn {
+		-moz-user-select: none;
+		background: #5aaadb none repeat scroll 0 0;
+		width: 40%;
+		height: 40px;
+		text-align: center;
+		border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+		border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+		margin-left:10%;
+		font-size:16px;
+		color:white;
+	}
+}
+
+#quick_note {
+	width: 90%;
+	text-align: center;
+	height: 180px;
+}
+	
+#quick_act {
+	height: 200px;
+	text-align: left;
+	width: 100%;
+}
+
+#div_quick_info {
+	width: 100%;
+	height: 50px;
+	text-align: center;
+	line-height: 30px;
+	font-size: 20px;
+}
+
+#confg_ok {
+	font-weight: normal;
+	color: black;
+	width: 100%;
+	height: 100px;
+	text-align: center;
+	font-size:16px;
+}
+
+#quick_ok {
+	font-weight: normal;
+	color: black;
+	font-size:16px;
+}
+
+@media (max-width: 480px){
+	.progress {
+	  height: 20px;
+	  width: 70%;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 2rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+@media (min-width: 480px) and (max-width: 700px){
+	.progress {
+	  height: 20px;
+	  width: 50%;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 1.5rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+@media (min-width: 700px) and (max-width: 1000px){
+	.progress {
+	  height: 20px;
+	  width: 40%;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 1.2rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+@media (min-width: 1000px) and (max-width: 1200px){
+	.progress {
+	  height: 20px;
+	  width: 55%;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 1.5rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+@media (min-width: 1200px) and (max-width: 1600px){
+	.progress {
+	  height: 20px;
+	  width: 45%;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 1.2rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+@media (min-width: 1600px) and (max-width: 2500px){
+	.progress {
+	  height: 20px;
+	  width: 1rem;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 1rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+@media (min-width: 2500px){
+	.progress {
+	  height: 20px;
+	  width: 0.7rem;
+	  background: #D7D7D7;
+	  border-left: 1px solid transparent;
+	  border-right: 1px solid transparent;
+	  border-radius: 10px;
+	  font-size:16px;
+	}
+	
+	#reg_process {
+		width: 0.7rem;
+		height: 10px;
+		background-color: #fff;
+		border: 1px solid #D7D7D7;
+	}
+}
+
+.progress > span {
+  position: relative;
+  float: left;
+  margin: 0 -1px;
+  min-width: 30px;
+  height: 18px;
+  line-height: 16px;
+  text-align: right;
+  background: #cccccc;
+  border: 1px solid;
+  border-color: #bfbfbf #b3b3b3 #9e9e9e;
+  border-radius: 10px;
+  background-image: -webkit-linear-gradient(top, #f0f0f0 0%, #dbdbdb 70%, #cccccc 100%);
+  background-image: -moz-linear-gradient(top, #f0f0f0 0%, #dbdbdb 70%, #cccccc 100%);
+  background-image: -o-linear-gradient(top, #f0f0f0 0%, #dbdbdb 70%, #cccccc 100%);
+  background-image: linear-gradient(to bottom, #f0f0f0 0%, #dbdbdb 70%, #cccccc 100%);
+  -webkit-box-shadow: inset 0 1px rgba(255, 255, 255, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.3), 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.progress .blue {
+  background: #5aaadb;
+  border-color: #459fd6 #3094d2 #277db2;
+  background-image: -webkit-linear-gradient(top, #aed5ed 0%, #7bbbe2 70%, #5aaadb 100%);
+  background-image: -moz-linear-gradient(top, #aed5ed 0%, #7bbbe2 70%, #5aaadb 100%);
+  background-image: -o-linear-gradient(top, #aed5ed 0%, #7bbbe2 70%, #5aaadb 100%);
+  background-image: linear-gradient(to bottom, #aed5ed 0%, #7bbbe2 70%, #5aaadb 100%);
+}
+
+.cancelbtn{
+	-moz-user-select: none;
+	background: #ffffff none repeat scroll 0 0;
+	width: 20%;
+	height: 40px;
+	text-align: center;
+	border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	margin:0 20px;
+}
+
+.confmbtn {
+	-moz-user-select: none;
+	background: #5aaadb none repeat scroll 0 0;
+	width: 20%;
+	height: 40px;
+	text-align: center;
+	border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	margin:0 20px;
+}
+.quick_befbtn{
+	-moz-user-select: none;
+	background: #ffffff none repeat scroll 0 0;
+	width: 20%;
+	height: 40px;
+	text-align: center;
+	border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	margin:0 20px;
+	font-size:16px;
+}
+
+.quick_nextbtn{
+	-moz-user-select: none;
+	background: #5aaadb none repeat scroll 0 0;
+	width: 20%;
+	height: 40px;
+	text-align: center;
+	border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	margin:0 20px;
+	font-size:16px;
+	color:white;
+}
+
+.savebtn {
+	-moz-user-select: none;
+	background: #5aaadb none repeat scroll 0 0;
+	width: 45%;
+	height: 40px;
+	text-align: center;
+	border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	font-size:16px;
+	color:white;
+}
+
+.cancelbtn {
+	-moz-user-select: none;
+	background: #ffffff none repeat scroll 0 0;
+	width: 45%;
+	height: 40px;
+	text-align: center;
+	border-radius: 20px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	font-size:16px;
+	color: red;
+}
+
+.beforbtn{
+	-moz-user-select: none;
+	background: #ffffff none repeat scroll 0 0;
+	width: 20%;
+	height: 35px;
+	text-align: center;
+	border-radius: 10px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	font-size:16px;
+}
+
+.afterbtn {
+	-moz-user-select: none;
+	background: #5aaadb none repeat scroll 0 0;
+	width: 20%;
+	height: 35px;
+	text-align: center;
+	border-radius: 10px; /*这句就是重点，让边框变为圆角*/
+	border: 1px solid #5aaadb; /*让边框变为1px宽度，直线，#CCC颜色*/
+	font-size:16px;
+	color:white;
+}
+.x_form_line3 {
+	width: auto;
+	line-height: 40px;
+}
+
+.x_form_line3 li {
+	float: left;
+	background-color:white;
+}
+
+#content_foot {
+	height:250px;
+}
+
+@media (max-width: 500px){
+	.x_form_caption3 {
+		width: 40%;
+		height: 40px;
+		text-align: right;
+		vertical-align: middle;
+		font-size: 15px;
+		color: #000000;
+		background-color:white;
+	}
+
+	.x_form_input3 {
+		width: 60%;
+		height: 40px;
+		text-align: left;
+		vertical-align: middle;
+		font-size: 15px;
+		color: #000000;
+	}
+}
+
+@media (min-width: 500px) and (max-width: 800px){
+	.x_form_caption3 {
+		width: 45%;
+		height: 40px;
+		text-align: right;
+		vertical-align: middle;
+		font-size: 15px;
+		color: #000000;
+		background-color:white;
+	}
+
+	.x_form_input3 {
+		width: 55%;
+		height: 40px;
+		text-align: left;
+		vertical-align: middle;
+		font-size: 15px;
+		color: #000000;
+	}
+}
+
+@media (min-width: 800px){
+	.x_form_caption3 {
+		width: 47%;
+		height: 40px;
+		text-align: right;
+		vertical-align: middle;
+		font-size: 15px;
+		color: #000000;
+		background-color:white;
+	}
+
+	.x_form_input3 {
+		width: 53%;
+		height: 40px;
+		text-align: left;
+		vertical-align: middle;
+		font-size: 15px;
+		color: #000000;
+	}
+}
+
+@media (max-width: 1000px){
+    #quickconfig_img {
+		width: 100%;
+		height: 250px;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		vertical-align:middle;
+		background-repeat: no-repeat;
+		background-image: url(../image/quick_body@05x.png);
+		background-position: 50%;
+	}
+}
+
+@media (min-width: 1000px){
+    #quickconfig_img {
+		width: 100%;
+		height: 400px;
+		text-align: center;
+		font-weight: normal;
+		line-height: 60px;
+		vertical-align:middle;
+		background-repeat: no-repeat;
+		background-image: url(../image/quick_body@05x.png);
+		background-position: 50%;
+	}
+}

@@ -1,0 +1,18 @@
+/* CSS Document */
+
+#l_content {
+	width: 600px;
+	font-size: 18px;
+}
+.button {
+	background: #36bdd2 none repeat scroll 0 0;
+    border: 1px solid #36bdd2;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    height: 30px;
+    line-height: 14px;
+    min-width: 90px;
+    margin: 0px 10px;
+}

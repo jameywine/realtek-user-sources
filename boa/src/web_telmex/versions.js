@@ -1,0 +1,9 @@
+var version_cpe_date = "2020-03-04";
+var version_cpe_build_ref = "20200304-1344";
+var version_cpe_infinitum = "VERSION_CPE_INFINITUM";
+var VERSION_CPE_INFINITUM = version_cpe_infinitum;
+var VERSION_CPE_SAIB_V1 = "VERSION_CPE_SAIB_V1";
+var VERSION_CPE_SAIB_V2 = "VERSION_CPE_SAIB_V2";
+var VERSION_CPE_TX_RESALE = "VERSION_CPE_TX_RESALE";
+var VERSION_CPE_PING_GENERIC = "VERSION_CPE_PING_GENERIC";
+var version_cpe = VERSION_CPE_INFINITUM ;

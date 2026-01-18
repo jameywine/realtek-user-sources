@@ -1,0 +1,208 @@
+﻿
+html, body,p {
+	margin:0;
+	padding:0;
+	FONT-SIZE: 12px; 
+	font-size: 12px;
+}
+input{
+	-webkit-box-shadow: 0 0 0px 1000px transparent  inset !important;
+	border: 0 none;
+	/*height: 30px;
+	line-height: 30px;*/
+	padding-left: 5px;
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	border-radius: 4px;
+}
+p {
+    display: block;
+    -webkit-margin-before: 1em;
+    -webkit-margin-after: 1em;
+    -webkit-margin-start: 0px;
+    -webkit-margin-end: 0px;
+}
+
+html,body,input,td, p, span{
+	font-family: "微软雅黑";
+}
+body{
+	text-align:center;
+	color: #000;
+}
+iframe
+{
+	border: 0 none;
+}
+table {
+	border-collapse:collapse;
+	border-spacing:0;
+	border-color:#666;
+}
+table tr td{
+	font-family: "微软雅黑";
+	font-size: small;
+	border-color:#666;
+	font-size: 12px;
+	color: #000;
+}
+.bgbgreg{
+	background-image: url(../image/bgreg.jpg); width:808px; height:427px; margin: 0 auto; margin-top:50px;
+}
+.bgbgreg_user{
+	background-image: url(../image/bgLN.jpg); width:808px; height:427px; margin: 0 auto; margin-top:50px;
+}
+.bggreen{
+	 width:808px; height:427px; background: url(../image/bggreen.jpg)no-repeat; margin: 0 auto; margin-top: 50px;
+}
+.bgerror{
+		 width:808px; height:427px; background: url(../image/bgreging.jpg)no-repeat; margin: 0 auto; margin-top: 50px;
+}
+.model{
+	position:absolute; margin-top:30px; margin-left:450px; height:30px; font-size: 13px; font-weight: bold;
+}
+.account{
+	font-weight: bold; font-size:15px;
+}
+
+.account_input {
+    width: 80px; border: none;  height: 20px; margin-top: 3px;
+}
+.div_visite{
+	position:absolute;  margin-top:240px ; margin-left:50px 
+}
+.input_btn{
+	width: 50px; margin-left:64px; margin-top:10px; background-color:transparent; border:0px black solid; font-weight: bold;
+}
+.input_btn_r{
+	width: 50px; margin-left:50px; margin-top:10px; background-color:transparent; border:0px black solid; font-weight: bold;
+}
+.input_btn_reg{
+	margin-left:40px; margin-top:12px; background-color:transparent; border:0px black solid; font-weight: bold;
+}
+.font_s10:{
+	FONT-SIZE:10px;
+}
+.font_s12:{
+	FONT-SIZE:10px;
+}
+.font_s14:{
+	FONT-SIZE:10px;
+}
+.back_login{
+	font-size: 14px;
+	font-weight: bold;
+}
+.back_login a{
+	padding-right:35px; font-size: 12px; color: #000; text-decoration:none;
+}
+.loid_info{
+	padding-top:50px;
+}
+.loid_remind{
+    text-align: left;
+	padding-left: 42px;
+	font-size: 11px;
+}
+.loid_remind_last{
+    text-align: left;
+	padding-left: 42px;
+	font-size: 11px;
+}
+.power_status{
+	font-size: 12px;
+	padding-left: 40px;
+	padding-top: 10px;
+	float: left;
+}
+.button_reg{
+	font-size: 12px;
+	vertical-align: top;
+	padding-right: 208px;
+	float: right;
+}
+.msg_tex{
+	padding-top: 155px;
+	color:#000;
+}
+form{
+	padding:0;
+	margin:0;
+}
+.logo_cu{
+	padding-left: 20px;
+	width: 101px;
+	height: 58px;
+	float: left;
+}
+.logo_footer{
+    padding: 15px;
+}
+.logo_right{
+	float: right;
+}
+.Unicom_bg{
+    background:#fff;
+    min-width: 900px;
+    min-height: 750px;
+    margin: 0 auto;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+}
+.site{
+	color: #000;
+	font-size: 14px;
+	text-align: left;
+}
+
+#btnOK {
+	color: #fff;
+	border: 1px solid #df6325;
+	text-decoration: none;
+	padding: 3px 10px;
+	margin-top: 20px;
+	display: inline-block;
+	background: #df6325;
+}
+#btnCancel {
+    color: #fff;
+    border: 1px solid #df6325;
+    text-decoration: none;
+    padding: 3px 10px;
+    margin-top: 20px;
+    display: inline-block;
+    background: #df6325;
+}
+#contentIframe {
+       background: #ffdbcf;
+	border-left:1px solid #ffdbcf;
+	height:450px !important;
+	padding-top: 10px;
+}
+#lstin td {
+	padding-top: 5px;
+}
+.td_set, .td_set tr td{
+	padding-top: 5px;
+}
+.btnsaveup, .btnaddup, .button, .BtnDel, .reg_btn{
+	color: #fff;
+	border: 1px solid #df6325;
+	text-decoration: none;
+	padding: 3px 10px;
+	margin-top: 20px;
+	display: inline-block;
+	background: #df6325;
+}
+#btnAddCnt {
+    background: #df6325;
+    border: 0 none;
+}

@@ -1,0 +1,106 @@
+/* CSS Document */
+
+#normaldisplay1{
+	width: 450px;
+	height: 120px;
+	text-align: left;
+}
+
+#normaldisplay1 h4 {
+	width: 550px;
+	padding: 0;
+	margin: 6px 0;
+	font-family: Arial,KaiTi,Sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+}
+#normaldisplay1 ul {
+	width: 550px;
+	list-style: decimal outside none;
+	font-family: Arial,KaiTi,Sans-serif;
+	font-size: 14px;
+	line-height: 20px;
+}
+#normaldisplay{
+	width: 450px;
+	height: 120px;
+	text-align: left;
+}
+
+#normaldisplay h4 {
+	width: 550px;
+	padding: 0;
+	margin: 6px 0;
+	font-family: Arial,KaiTi,Sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+}
+#normaldisplay ul {
+	width: 550px;
+	list-style: decimal outside none;
+	font-family: Arial,KaiTi,Sans-serif;
+	font-size: 14px;
+	line-height: 20px;
+}
+
+#reg_bg {
+	background: #fff none repeat scroll 0 0;
+    border-radius: 10px;
+    margin: 0 auto;
+    height: 600px;
+    position: relative;
+    text-align: center;
+    width: 600px;
+}
+
+#reg_act {
+	width: 450px;
+	height: 120px;
+	text-align: center;
+}
+
+#reg_act p{
+	width: 450px;
+	height: 30px;
+	font-size: 14px;
+}
+
+#reg_change {
+	width: 450px;
+	height: 30px;
+}
+
+#reg_loid {
+	width: 450px;
+	height: 80px;
+	line-height: 30px;
+}
+
+#reg_loid li {
+	width: 450px;
+	height: 30px;
+}
+
+#reg_ponpass {
+	width: 450px;
+	height: 60px;
+	line-height: 30px;
+}
+
+#reg_ponpass li {
+	width: 450px;
+	height: 30px;
+}
+
+label {
+	display: block;
+	float: left;
+	width: 100px;
+	padding-left: 50px;
+	text-align: right;
+}
+
+#reg_btn {
+	width: 450px;
+	text-align: center;
+}

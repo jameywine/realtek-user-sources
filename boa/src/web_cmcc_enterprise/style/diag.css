@@ -1,0 +1,40 @@
+/* CSS Document */
+
+.X_RESULT {
+	width: 530px;
+	height: 300px;
+	line-height: 300px;
+}
+
+.X_RESULT_LI {
+	width: 530px;
+	height: 300px;
+}
+
+.X_RESULT_TEXT {
+	width: 95%;
+	height: 95%;
+	text-align: left;
+	vertical-align: top;
+	font-size: 10px;
+}
+
+.x_table1 {
+	border-collapse: collapse;
+	border: 1px solid #888888;
+	width: 77%;
+	font-size: 14px;
+	vertical-align: middle;
+	height:50px
+}
+
+.x_table1 tr {
+	height: 24px;
+	vertical-align: middle;
+} 
+
+.x_table1 td {
+	border: 1px solid #aaaaaa;
+	background-color: #efefef;
+	vertical-align: middle;
+}

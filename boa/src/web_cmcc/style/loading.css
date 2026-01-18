@@ -1,0 +1,111 @@
+/*****loading1: Horizontal loading effect (Begin)*****/
+#loading1{
+	background-color: #374140;
+	height: 100%;
+	width: 100%;
+	position: fixed;
+	z-index: 1;
+	margin-top: 0px;
+	top: 0px;
+}
+
+#loading1_center{
+	width: 100%;
+	height: 150px;
+	position: relative;
+}
+
+#loading1_center_absolute {
+	width: 300px;
+	margin-left:12%;
+	overflow:hidden;
+}
+
+.loading1_prompt{
+	width: 300px;
+	height: 20px;
+	font-size: 20px;
+	color: white;
+	margin-left: 10%;
+	margin-top:20px；
+}
+
+.loading1_object{
+	width: 20px;
+	height: 20px;
+	background-color: #FFF;
+	float: left;
+	margin-left: 20%;
+	margin-top: 30px;
+	-moz-border-radius: 50% 50% 50% 50%;
+	-webkit-border-radius: 50% 50% 50% 50%;
+	border-radius: 50% 50% 50% 50%;
+}
+
+#loading1_object1 {	
+	-webkit-animation: loading1_object1 1.5s infinite;
+	animation: loading1_object1 1.5s infinite;
+}
+#loading1_object2 {
+	-webkit-animation: loading1_object2 1.5s infinite;
+	animation: loading1_object2 1.5s infinite;
+	-webkit-animation-delay: 0.25s; 
+    animation-delay: 0.25s;
+}
+#loading1_object3 {
+    -webkit-animation: loading1_object3 1.5s infinite;
+	animation: loading1_object3 1.5s infinite;
+	-webkit-animation-delay: 0.5s;
+    animation-delay: 0.5s;
+}
+
+@-webkit-keyframes loading1_object1 {
+	75% { -webkit-transform: scale(0); }
+}
+
+@keyframes loading1_object1 {
+  75% { 
+    transform: scale(0);
+    -webkit-transform: scale(0);
+  }
+}
+
+@-webkit-keyframes loading1_object2 {
+  75% { -webkit-transform: scale(0); }
+}
+
+@keyframes loading1_object2 {
+  75% { 
+    transform: scale(0);
+    -webkit-transform:  scale(0);
+  }
+}
+
+@-webkit-keyframes loading1_object3 {
+  75% { -webkit-transform: scale(0); }
+}
+
+@keyframes loading1_object3 {
+  75% { 
+    transform: scale(0);
+    -webkit-transform: scale(0);
+  }  
+}
+/*****loading1: Horizontal loading effect (End)*****/
+
+/* Example:
+<table id="loading1_prompt_id" style="display:none">					
+	<tr>
+		<td>
+		<div id="loading1_center">
+			<div id="loading1_center_absolute">
+				<div class="loading1_prompt" style="FONT-FAMILY: '宋体';">请稍候，启动配置检测中...</div>
+				<div class="loading1_object" id="loading1_object1"></div>
+				<div class="loading1_object" id="loading1_object2"></div>
+				<div class="loading1_object" id="loading1_object3"></div>								
+			</div>
+		</div>
+		</td>
+	</tr>
+</table>
+*/

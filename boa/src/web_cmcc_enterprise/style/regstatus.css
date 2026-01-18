@@ -1,0 +1,32 @@
+/* CSS Document */
+
+TABLE{width:100%;}
+TR{height:16px;}
+SELECT {width:150px;}
+
+#wan_imgcheck {
+	background-color: #ebebeb;
+	background-repeat: no-repeat;
+	background-position: 98%;
+}
+
+#wan_notecheck {
+	background-color: #ebebeb;
+}
+
+#voip_imgcheck {
+	background-color: #ebebeb;
+	background-repeat: no-repeat;
+	background-position: 98%;
+}
+
+#voip_notecheck {
+	background-color: #ebebeb;
+}
+
+#reminder {
+	height: 40px;
+	font-size:16px;
+	background-repeat: no-repeat;
+	background-position: 46% 0;
+}

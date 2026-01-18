@@ -1,0 +1,12 @@
+EXEC = systemd
+RC_LEVEL_SYSTEMD=/etc/init.d/rc18
+
+.PHONY: rcX
+rcX:
+#	$(ROMFSINST) -a "::respawn:/bin/systemd" /etc/inittab
+	$(ROMFSINST) -a "/bin/systemd&" $(RC_LEVEL_SYSTEMD)
+
+romfs:
+	$(ROMFSINST) /bin/$(EXEC)
+
+clean:

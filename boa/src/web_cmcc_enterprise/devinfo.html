@@ -1,0 +1,443 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//Dtd XHTML 1.0 Transitional//EN" "http://www.w3.org/tr/xhtml1/Dtd/xhtml1-Transitional.dtd">
+<html>
+<head>
+<title>中国移动融合企业网关</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="style/ont.css" type="text/css" rel="stylesheet" />
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/common.js"></script>
+<script type="text/javascript" src="js/menu_dir.js"></script>
+<script type="text/javascript" src="js/menu.js"></script>
+<script type="text/javascript" src="js/url.js"></script>
+<style type="text/css">
+
+#VOIPStatusTable {
+	width: 450px;
+}
+
+</style>
+
+<script type="text/javascript">
+
+var devinfo = {
+	dev_name	: "",
+	dev_id		: "",
+	hw_ver		: "",
+	sw_ver		: "",
+	eqsn		: "",
+	dev_type	: "",
+	pon_state	: 0,
+	eth_state	: 0
+};
+
+var WanStatus = {
+	WanList : []
+};
+
+var VoipInfo = {
+	VoipType		: "",
+	POTSCount		: 0,
+	VoipList		: []
+};
+
+var mode_list	= ["桥接", "动态DHCP", "PPPoE", "静态IP", "PPPoE"];
+var status_list	= ["断开", "连上", "连接中", "连接模式变化"];
+var voip_status_list = new Array("未注册", "已注册", "注册失败");
+
+Ont.CurUserName = "CMCCAdmin";
+Ont.CurLoginUser = 2;
+Ont.StrOntModel = "H10g-02";
+Ont.DisableLoidCfg = 1;
+Ont.ProvinceCode = "GENERAL";
+Ont.SsidWebControl = 1;
+Ont.LogoutTimeout = 300000;
+Ont.LanNum  = 4;
+Ont.UsbNum  = 1;
+Ont.WifiNum = 1;
+Ont.SsidNum = 4;
+Ont.PotsNum = 1;
+Ont.ProtocolVer = 3;
+Ont.Webdevicename = "H10g";
+Ont.PotsNum = 1;
+Ont.dev_uplink_type = "Gpon";
+Ont.QuickAuto = 0;
+Ont.SWVER = "V1.0.0.0";
+Ont.SWHZ4VER = "ZG_HZ4_FW_1GV_18_02_02_001";
+
+devinfo.mac = "54:C5:7A:06:F8:6B";
+devinfo.dev_name = "H10g-02";
+devinfo.dev_id   = "54C57ACMCC11100742";
+devinfo.eqsn     = "CMCC11100742";
+devinfo.hw_ver   = "V1.0";
+devinfo.sw_ver   = "V1.0.0.0";
+
+devinfo.pon_state = 0;
+
+WanStatus.WanList[0]            = {};
+WanStatus.WanList[0].index      = 0;
+WanStatus.WanList[0].valid      = 1;
+WanStatus.WanList[0].enable     = 1;
+WanStatus.WanList[0].bridge     = 0;
+WanStatus.WanList[0].service    = 2;
+WanStatus.WanList[0].vlan_enable= 1;
+WanStatus.WanList[0].vlan_pbit  = 0;
+WanStatus.WanList[0].vlan_vid   = 100;
+WanStatus.WanList[0].ip_mode    = 3;
+WanStatus.WanList[0].ip_ver     = 1;
+WanStatus.WanList[0].mac        = "54:c5:7a:06:f8:70";
+WanStatus.WanList[0].ipv4_state = 0;
+WanStatus.WanList[0].ipv4_ip    = "0.0.0.0";
+WanStatus.WanList[0].ipv4_mask  = "0.0.0.0";
+WanStatus.WanList[0].ipv4_gw    = "0.0.0.0";
+WanStatus.WanList[0].ipv4_dns1  = "0.0.0.0";
+WanStatus.WanList[0].ipv4_dns2  = "0.0.0.0";
+WanStatus.WanList[1]            = {};
+WanStatus.WanList[1].index      = 1;
+WanStatus.WanList[1].valid      = 1;
+WanStatus.WanList[1].enable     = 1;
+WanStatus.WanList[1].bridge     = 0;
+WanStatus.WanList[1].service    = 4;
+WanStatus.WanList[1].vlan_enable= 1;
+WanStatus.WanList[1].vlan_pbit  = 0;
+WanStatus.WanList[1].vlan_vid   = 200;
+WanStatus.WanList[1].ip_mode    = 1;
+WanStatus.WanList[1].ip_ver     = 1;
+WanStatus.WanList[1].mac        = "54:c5:7a:06:f8:6f";
+WanStatus.WanList[1].ipv4_state = 0;
+WanStatus.WanList[1].ipv4_ip    = "0.0.0.0";
+WanStatus.WanList[1].ipv4_mask  = "0.0.0.0";
+WanStatus.WanList[1].ipv4_gw    = "0.0.0.0";
+WanStatus.WanList[1].ipv4_dns1  = "0.0.0.0";
+WanStatus.WanList[1].ipv4_dns2  = "0.0.0.0";
+
+
+ VoipInfo.POTSCount=1;
+VoipInfo.VoipType="sip";
+VoipInfo.VoipList[0] = {
+State : 5,
+Num : "sss"
+};
+
+
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+
+Ont.CurMainMenu = "status";
+Ont.CurSubMenu = "devinfo";
+
+function WebInit()
+{
+	$("#div_save").hide();
+
+	var webdevicename=Ont.Webdevicename + "融合企业网关";
+	$("#dev_type").html(webdevicename);
+	
+	$("#dev_uplink_type").html(Ont.dev_uplink_type);
+	$("#dev_name").html(devinfo.dev_name.replace("/(^_*)|(_*$)/g", ""));
+	$("#dev_id").html(devinfo.dev_id);
+	$("#eqsn").html(devinfo.eqsn);
+	$("#hw_ver").html(devinfo.hw_ver.replace("/(^_*)|(_*$)/g", ""));
+	$("#sw_ver").html(devinfo.sw_ver);
+	if(Ont.dev_uplink_type == "Lan")
+	{
+		$("#ethstate").show();
+		$("#wan_status").hide();	
+		$("#eth_state").html((1 == devinfo.eth_state) ? "已注册" : "未注册");
+	}
+	else
+	{
+		$("#gponsn").show();
+		$("#ponstate").show();
+		$("#pon_state").html((1 == devinfo.pon_state) ? "已注册" : "未注册");
+	}
+
+	showWANStatusTable();
+	showVOIPStatusTable();
+}
+
+function showWANStatusTable()
+{
+	var table = "";
+	table += "<table id=\"WANStatusTable\" class=\"x_table\">";
+	table += "<tr>";
+	table += "<th style=\"width: 15%;\">WAN名称</th>";
+	table += "<th>状态</th>";
+	table += "<th>连接方式</th>";
+	table += "<th>启用</th>";
+	table += "<th>VLAN</th>";
+	table += "<th>IPv4地址</th>";
+	table += "<th>子网掩码</th>";
+	table += "</tr>";
+	table += "</table>";
+
+	$("#WanListTableContainer").html(table);
+
+	$.each(WanStatus.WanList, function(wi, wv) {
+		if (wv.ip_ver == 2) {
+			return true;
+		}
+
+		var row = $("#WANStatusTable").get(0).insertRow($("#WANStatusTable").get(0).rows.length);
+		var cname = row.insertCell(0);
+		var clink = row.insertCell(1);
+		var cmode = row.insertCell(2);
+		var cenable = row.insertCell(3);
+		var cvlan = row.insertCell(4);
+		var caddr = row.insertCell(5);
+		var cmask = row.insertCell(6);
+
+		cname.innerHTML = GetWanName(wv);
+		cenable.innerHTML = (0 != wv.enable)?"启用":"关闭";
+		cvlan.innerHTML = wv.vlan_vid;
+
+		if (1 == wv.bridge) {
+			cmode.innerHTML = "桥接";
+		} else {
+			clink.innerHTML = status_list[wv.ipv4_state];
+			cmode.innerHTML = mode_list[wv.ip_mode];
+			if (1 == wv.ipv4_state) {
+				caddr.innerHTML = wv.ipv4_ip;
+				cmask.innerHTML = wv.ipv4_mask;
+			}
+		}
+
+	});
+
+	RecalcDynamicTableHeight("WANStatusTable");
+}
+
+function GetVoipStatus(index)
+{
+	if (5 == VoipInfo.VoipList[index].State || 6 == VoipInfo.VoipList[index].State)// TWM_POTS_REGISTERFAILLINKDOWN ， TWM_POTS_REGISTERFAILNOTCOMPLETE
+	{
+		return 0;
+	}
+	if (8 == VoipInfo.VoipList[index].State)
+	{
+	   	return 1;
+	}
+	if (VoipInfo.VoipList[index].State > 1)
+	{
+		return 2;
+	}
+	
+	return	0;
+}
+
+function showVOIPStatusTable(){
+	var TR = "";
+	TR += '<table id="VOIPStatusTable" class="x_table">\n';
+	TR += '<tr>\n';
+	TR += '<th>线路</th>\n';
+	TR += '<th>注册状态</th>\n';
+	TR += '</tr>\n';
+	for (var i = 0; i < VoipInfo.POTSCount; i++)
+	{
+		TR += '<tr>\n';
+		TR += '<td>POTS' + (i+1) + '</td>';
+		TR += '<td>' + voip_status_list[GetVoipStatus(i)] + '</td>';
+		TR += '</tr>\n';
+	}
+	TR += '</table>'
+	$("#voip_bussiness_info").html(TR);
+	RecalcDynamicTableHeight("VOIPStatusTable");
+}
+
+//]]>
+</script>
+
+<script type="text/javascript">
+
+$(function() {
+	if (window.top.location.href == window.location.href)
+	{
+		window.location.href = "/index.html";
+		return;
+	}
+
+	$.each(Ont.MainMenu, function(mi, mv){
+		if (mv.id == Ont.CurMainMenu)
+		{
+			/*
+			if (mv.id == "help")
+			{
+				initHelpMenu(mv.submenu);
+			}
+			*/
+			$.each(mv.submenu, function(smi, smv){
+				if (smv.id == Ont.CurSubMenu)
+				{
+					if (!isSubMenuShow(smv))
+					{
+						window.top.location.href = "/admin/login.asp";
+					}
+					return false;
+				}
+			});
+			return false;
+		}
+	});
+
+	window.Ont.InitProvince();
+
+	WriteMainMenu();
+	WriteSubMenu();
+	WebInit();
+	initMainContent();
+
+	$S("XWebPageName", Ont.CurSubMenu);
+	$("#XForm").attr("action", "/GponForm/" + Ont.CurSubMenu + "_Form");
+
+	setTimeout(function(){window.top.location.href = "logout.html";}, Ont.LogoutTimeout);
+	
+	$("#logout").click(function() {
+		window.top.location.href = "logout.html";
+	});
+	
+	$("#btn_cancel").click(function() {
+		onCancel();
+	});
+
+	$("#login_username").html(Ont.CurUserName);
+	$("#logout").html(Ont.StrLogout);
+	//$("#ont_name").html(Ont.StrOntName);
+	//$("#ont_model").html(Ont.StrOntModel.replace("/(^_*)|(_*$)/g", ""));
+
+	$(".x_table tr:nth-child(even)").addClass("even");
+	$(".x_table tr:nth-child(odd)").addClass("odd");
+	var webdevicename=Ont.Webdevicename + "融合企业网关";
+	$("#device_name").html(webdevicename);
+});
+
+function onCancel()
+{
+	window.location.reload();
+}
+
+</script>
+</head>
+<body id="x_root_body">
+
+<div id="header">
+	<div id="logo"></div>
+	<div id="header_info">
+		<div id="dev_info">终端型号：<span id="device_name"></span></div>
+		<div id="user_info">欢迎您，<span id="login_username">admin</span>
+		<a href="#" id="logout"></a>
+		</div>
+	</div>
+</div>
+
+<div id="menu">
+	<div id="main_menu"></div>
+</div>
+
+<div id="container">
+
+<div id="nav">
+	<div id="nav_header"></div>
+	<div id="sub_menu"></div>
+</div>
+
+<div id="maincontent">
+
+<div id="content">
+
+<form id="XForm" name="XForm" method="post" action="">
+<input id="XWebPageName" name="XWebPageName" type="hidden" value="" />
+
+
+
+<script type="text/javascript">WriteMainTitle("设备基本信息", "dev_basic");</script>
+<div id="x_dev_basic" class="x_main_content">
+
+<div class="x_sub_title">设备基本信息</div>
+<div class="x_form_area">
+	<ul class="x_form_line">
+		<li class="x_form_caption">设备类型：</li>
+		<li class="x_form_input" id="dev_type"></li>
+	</ul>
+	<ul class="x_form_line">
+		<li class="x_form_caption">设备接入类型：</li>
+		<li class="x_form_input" id="dev_uplink_type"></li>
+	</ul>
+	<ul class="x_form_line">
+		<li class="x_form_caption">设备型号：</li>
+		<li class="x_form_input" id="dev_name"></li>
+	</ul>
+	<ul class="x_form_line">
+		<li class="x_form_caption">设备标识号：</li>
+		<li class="x_form_input" id="dev_id"></li>
+	</ul>
+	<div id="gponsn" style="display:none">
+	<ul class="x_form_line">
+		<li class="x_form_caption">GPON SN：</li>
+		<li class="x_form_input" id="eqsn"></li>
+	</ul>
+	</div>
+	<ul class="x_form_line">
+		<li class="x_form_caption">硬件版本：</li>
+		<li class="x_form_input" id="hw_ver"></li>
+	</ul>
+	<ul class="x_form_line">
+		<li class="x_form_caption">软件版本：</li>
+		<li class="x_form_input" id="sw_ver"></li>
+	</ul>
+	<div id="ponstate" style="display:none">
+	<ul class="x_form_line">
+		<li class="x_form_caption">PON注册状态：</li>
+		<li class="x_form_input" id="pon_state"></li>
+	</ul>
+	</div>
+	<div id="ethstate" style="display:none">
+	<ul class="x_form_line">
+		<li class="x_form_caption">以太网状态：</li>
+		<li class="x_form_input" id="eth_state"></li>
+	</ul>
+	</div>
+</div>
+
+</div>
+
+<script type="text/javascript">WriteMainTitle("WAN/PON侧状态", "wan_status");</script>
+<div id="x_wan_status" class="x_main_content">
+
+<div class="x_sub_title">WAN/PON侧状态</div>
+<div class="x_form_area">
+<script type="text/javascript">WriteDynamicTable("", "WanListTableContainer");</script>
+</div>
+
+</div>
+
+<script type="text/javascript">WriteMainTitle("语音口状态", "voip_info");</script>
+<div id="x_voip_info" class="x_main_content">
+
+<div class="x_sub_title">语音口状态</div>
+<div class="x_form_area">
+<script type="text/javascript">WriteDynamicTable("", "voip_bussiness_info");</script>
+</div>
+
+</div>
+
+
+<div id="div_save" class="x_form_save">
+	<input type="button" id="btn_save" class="btn_save" value="确定" />
+	<input type="button" id="btn_cancel" class="btn_cancel" value="取消" />
+</div>
+
+</form>
+<div style="clear:both;"></div>
+
+</div> <!-- end of div[content] -->
+
+</div>
+
+</div>
+
+</body>
+</html>
+
+
